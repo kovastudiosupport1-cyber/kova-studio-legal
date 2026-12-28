@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — BillVox</title>
+  <style>
+:root {
+  --bg: #F4F7FB;
+  --surface: #FFFFFF;
+  --navy: #0B1221;
+  --navy-soft: #16213B;
+  --blue: #1D4ED8;
+  --blue-light: #EFF6FF;
+  --text: #0F172A;
+  --muted: #475569;
+  --border: #E2E8F0;
+  --radius: 14px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+header {
+  background: var(--navy);
+  color: #FFFFFF;
+  padding: 20px 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.header-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--navy-soft);
+  border: 1px solid rgba(59,130,246,0.45);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+.brand-mark span {
+  display: block;
+  width: 3px;
+  border-radius: 99px;
+  background: #FFFFFF;
+}
+.brand-mark span:nth-child(1) { height: 10px; }
+.brand-mark span:nth-child(2) { height: 18px; background: #60A5FA; }
+.brand-mark span:nth-child(3) { height: 14px; }
+.brand-mark span:nth-child(4) { height: 8px; }
+.brand strong { color: #60A5FA; }
+nav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+nav a {
+  color: #CBD5E1;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+nav a:hover, nav a.active { color: #FFFFFF; }
+.lang-switch {
+  display: inline-flex;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 999px;
+  padding: 3px;
+  gap: 2px;
+}
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: #CBD5E1;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.lang-btn.active {
+  background: var(--blue);
+  color: #FFFFFF;
+}
+main {
+  max-width: 860px;
+  margin: 32px auto 64px;
+  padding: 0 20px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 36px 32px;
+  box-shadow: 0 6px 24px rgba(15,23,42,0.04);
+}
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  margin-bottom: 10px;
+  color: var(--navy);
+}
+.meta {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 26px;
+}
+h2 {
+  font-size: 1.18rem;
+  color: var(--navy);
+  margin-top: 26px;
+  margin-bottom: 10px;
+}
+p { margin-bottom: 12px; color: #1E293B; }
+ul, ol {
+  margin: 0 0 14px 22px;
+  color: #1E293B;
+}
+li { margin-bottom: 6px; }
+.callout {
+  background: var(--blue-light);
+  border: 1px solid #BFDBFE;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin: 18px 0;
+  color: #1E3A8A;
+}
+.callout strong { color: #0F172A; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.link-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  background: #F8FAFC;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.link-card:hover {
+  border-color: var(--blue);
+  transform: translateY(-2px);
+}
+.link-card h3 {
+  font-size: 1.05rem;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+.link-card p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 0;
+}
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 11px 18px;
+  border-radius: 10px;
+  margin-top: 8px;
+}
+.btn:hover { background: #1E40AF; }
+footer {
+  max-width: 860px;
+  margin: 0 auto 40px;
+  padding: 0 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.lang-es { display: none; }
+body.es .lang-en { display: none; }
+body.es .lang-es { display: block; }
+span.lang-es, a.lang-es { display: none; }
+body.es span.lang-en, body.es a.lang-en { display: none; }
+body.es span.lang-es, body.es a.lang-es { display: inline; }
+@media (max-width: 600px) {
+  .card { padding: 24px 20px; }
+  h1 { font-size: 1.55rem; }
+}
+</style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span>Bill<strong>Vox</strong></span>
+      </a>
+      <nav>
+        <a href="index.html"><span class="lang-en">Home</span><span class="lang-es">Inicio</span></a>
+        <a href="privacy.html" class="active"><span class="lang-en">Privacy</span><span class="lang-es">Privacidad</span></a>
+        <a href="terms.html"><span class="lang-en">Terms</span><span class="lang-es">Términos</span></a>
+        <a href="delete-account.html"><span class="lang-en">Delete Data</span><span class="lang-es">Eliminar Datos</span></a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    
+<div class="card">
+  <div class="lang-en">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 10, 2026 &middot; App: BillVox (<code>com.billvox.app</code>)</p>
+    <p>This Privacy Policy explains how <strong>BillVox</strong> ("we", "our", or "the App") collects, uses, stores, and protects your information when you use our mobile application.</p>
+
+    <h2>1. Offline-First Local Data</h2>
+    <p>BillVox is designed to work offline first. Business profiles, logos, customers, product catalogs, quotes, invoices, payment links, and expense records you enter are stored locally on your device in an encrypted-at-rest OS sandbox database. We do not access your local files unless you explicitly trigger a cloud backup or AI parsing request.</p>
+
+    <h2>2. Information We Process When You Use Optional Features</h2>
+    <ul>
+      <li><strong>Account &amp; Cloud Backup (Optional):</strong> If you sign in with Google or email to enable cloud sync, we process your email address, user identifier, and encrypted backup snapshots through <strong>Supabase</strong> solely so you can restore your data across devices.</li>
+      <li><strong>AI Voice Dictation &amp; Voice Expense AI (Optional):</strong> When you tap the Voice AI button, the dictated text or voice clip is transmitted securely over HTTPS to our backend edge function and processed transiently by the <strong>Google Gemini API</strong> to extract structured fields (such as customer name, items, quantities, prices, or expense category). We do not sell this data or use it for advertising.</li>
+      <li><strong>Camera &amp; Photos (Optional):</strong> Accessed only when you choose to attach a business logo or scan a receipt photo for an expense entry.</li>
+      <li><strong>Subscriptions &amp; Purchases:</strong> In-app purchases and BillVox Pro subscriptions are processed securely by <strong>Google Play Billing</strong> and managed via <strong>RevenueCat</strong>. We receive anonymized purchase entitlement status (e.g., active Pro subscription) and never collect or store your credit card or bank account details.</li>
+    </ul>
+
+    <h2>3. Zero Third-Party Advertising</h2>
+    <p>BillVox contains <strong>no third-party advertising networks</strong> and does not sell, rent, or trade your personal or business information to data brokers.</p>
+
+    <h2>4. Data Security &amp; Retention</h2>
+    <p>All network communications between the App and our cloud providers use TLS/HTTPS encryption. Local data remains on your device until you delete it or uninstall the App. Cloud backups remain stored while your account is active and are permanently deleted upon account deletion.</p>
+
+    <h2>5. Your Rights &amp; Data Deletion</h2>
+    <p>You can export your documents as PDFs at any time and permanently delete your account, cloud backups, and local data directly inside the app under <strong>Settings &rarr; Delete account &amp; local data</strong>, or by following our <a href="delete-account.html">Account &amp; Data Deletion instructions</a>.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>BillVox is a business productivity tool intended for users aged 16 and older. We do not knowingly collect personal information from children under 13.</p>
+
+    <h2>7. Changes &amp; Contact</h2>
+    <p>We may update this policy as BillVox evolves. Any changes will be posted on this page with an updated effective date. For privacy questions, contact us at <a href="mailto:billvox.support@proton.me">billvox.support@proton.me</a>.</p>
+  </div>
+
+  <div class="lang-es">
+    <h1>Política de Privacidad</h1>
+    <p class="meta">Fecha de vigencia: 10 de diciembre de 2026 &middot; App: BillVox (<code>com.billvox.app</code>)</p>
+    <p>Esta Política de Privacidad explica cómo <strong>BillVox</strong> ("nosotros" o "la App") recopila, utiliza, almacena y protege tu información cuando utilizas nuestra aplicación móvil.</p>
+
+    <h2>1. Datos locales (Enfoque Offline-First)</h2>
+    <p>BillVox está diseñada para funcionar sin conexión a internet. Tus perfiles de negocio, logotipos, clientes, catálogo, cotizaciones, facturas, enlaces de pago y egresos se guardan localmente en tu dispositivo. No accedemos a tus registros locales salvo cuando activas voluntariamente el respaldo en la nube o el dictado por voz con IA.</p>
+
+    <h2>2. Información procesada en funciones opcionales</h2>
+    <ul>
+      <li><strong>Cuenta y Respaldo en la Nube (Opcional):</strong> Si inicias sesión con Google o correo electrónico para activar respaldos, procesamos tu correo, identificador de usuario y copias de seguridad a través de <strong>Supabase</strong> únicamente para permitirte restaurar tus datos en otro dispositivo.</li>
+      <li><strong>Dictado por Voz con IA y Gastos por Voz (Opcional):</strong> Cuando presionas el botón de Voz con IA, el texto dictado o nota de voz se envía cifrado por HTTPS a nuestra función de servidor y se procesa de forma transitoria mediante la <strong>API de Google Gemini</strong> para estructurar los campos de tu cotización, factura o gasto. No vendemos esta información ni la usamos para publicidad.</li>
+      <li><strong>Cámara y Galería (Opcional):</strong> Se solicita acceso únicamente cuando decides subir el logo de tu empresa o fotografiar un recibo de gasto.</li>
+      <li><strong>Suscripciones y Compras:</strong> Los pagos de BillVox Pro son procesados de forma segura por <strong>Google Play Billing</strong> y validados mediante <strong>RevenueCat</strong>. Solo recibimos el estado de tu licencia (por ejemplo, Pro activo) y nunca almacenamos datos de tu tarjeta bancaria.</li>
+    </ul>
+
+    <h2>3. Cero anuncios de terceros</h2>
+    <p>BillVox <strong>no incluye redes publicitarias de terceros</strong> y nunca vende, alquila ni comercializa tus datos personales ni la información de tus clientes.</p>
+
+    <h2>4. Seguridad y retención de datos</h2>
+    <p>Todas las comunicaciones entre la App y los servidores utilizan cifrado TLS/HTTPS. Tus datos locales permanecen en tu teléfono hasta que los borres o desinstales la aplicación. Los respaldos en la nube se conservan mientras tu cuenta esté activa y se eliminan permanentemente cuando solicitas borrar tu cuenta.</p>
+
+    <h2>5. Tus derechos y eliminación de datos</h2>
+    <p>Puedes exportar tus documentos en PDF en cualquier momento y eliminar de forma permanente tu cuenta, respaldos en la nube y datos locales desde <strong>Ajustes &rarr; Eliminar cuenta y datos locales</strong>, o siguiendo nuestras <a href="delete-account.html">instrucciones de eliminación de cuenta y datos</a>.</p>
+
+    <h2>6. Privacidad de menores</h2>
+    <p>BillVox es una herramienta de productividad comercial dirigida a personas mayores de 16 años. No recopilamos intencionalmente datos personales de menores de 13 años.</p>
+
+    <h2>7. Cambios y contacto</h2>
+    <p>Podemos actualizar esta política cuando agreguemos nuevas funciones. Cualquier cambio se publicará en esta página con su nueva fecha de vigencia. Si tienes dudas sobre privacidad, escríbenos a <a href="mailto:billvox.support@proton.me">billvox.support@proton.me</a>.</p>
+  </div>
+</div>
+
+  </main>
+  <footer>
+    <span class="lang-en">&copy; 2026 BillVox (com.billvox.app). All rights reserved. Contact: billvox.support@proton.me</span>
+    <span class="lang-es">&copy; 2026 BillVox (com.billvox.app). Todos los derechos reservados. Contacto: billvox.support@proton.me</span>
+  </footer>
+  
+<script>
+(function() {
+  function setLang(lang) {
+    document.body.classList.toggle('es', lang === 'es');
+    document.documentElement.lang = lang === 'es' ? 'es' : 'en';
+    document.querySelectorAll('.lang-btn').forEach(function(btn) {
+      btn.classList.toggle('active', btn.dataset.lang === lang);
+    });
+    try { localStorage.setItem('billvox_lang', lang); } catch (e) {}
+  }
+  var params = new URLSearchParams(window.location.search);
+  var urlLang = params.get('lang');
+  var saved = null;
+  try { saved = localStorage.getItem('billvox_lang'); } catch (e) {}
+  var initial = (urlLang === 'es' || urlLang === 'en') ? urlLang : (saved || 'en');
+  setLang(initial);
+  document.querySelectorAll('.lang-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() { setLang(btn.dataset.lang); });
+  });
+})();
+</script>
+
+</body>
+</html>
