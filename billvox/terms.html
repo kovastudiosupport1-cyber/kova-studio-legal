@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Use — BillVox</title>
+  <style>
+:root {
+  --bg: #F4F7FB;
+  --surface: #FFFFFF;
+  --navy: #0B1221;
+  --navy-soft: #16213B;
+  --blue: #1D4ED8;
+  --blue-light: #EFF6FF;
+  --text: #0F172A;
+  --muted: #475569;
+  --border: #E2E8F0;
+  --radius: 14px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+header {
+  background: var(--navy);
+  color: #FFFFFF;
+  padding: 20px 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.header-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--navy-soft);
+  border: 1px solid rgba(59,130,246,0.45);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+.brand-mark span {
+  display: block;
+  width: 3px;
+  border-radius: 99px;
+  background: #FFFFFF;
+}
+.brand-mark span:nth-child(1) { height: 10px; }
+.brand-mark span:nth-child(2) { height: 18px; background: #60A5FA; }
+.brand-mark span:nth-child(3) { height: 14px; }
+.brand-mark span:nth-child(4) { height: 8px; }
+.brand strong { color: #60A5FA; }
+nav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+nav a {
+  color: #CBD5E1;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+nav a:hover, nav a.active { color: #FFFFFF; }
+.lang-switch {
+  display: inline-flex;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 999px;
+  padding: 3px;
+  gap: 2px;
+}
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: #CBD5E1;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.lang-btn.active {
+  background: var(--blue);
+  color: #FFFFFF;
+}
+main {
+  max-width: 860px;
+  margin: 32px auto 64px;
+  padding: 0 20px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 36px 32px;
+  box-shadow: 0 6px 24px rgba(15,23,42,0.04);
+}
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  margin-bottom: 10px;
+  color: var(--navy);
+}
+.meta {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 26px;
+}
+h2 {
+  font-size: 1.18rem;
+  color: var(--navy);
+  margin-top: 26px;
+  margin-bottom: 10px;
+}
+p { margin-bottom: 12px; color: #1E293B; }
+ul, ol {
+  margin: 0 0 14px 22px;
+  color: #1E293B;
+}
+li { margin-bottom: 6px; }
+.callout {
+  background: var(--blue-light);
+  border: 1px solid #BFDBFE;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin: 18px 0;
+  color: #1E3A8A;
+}
+.callout strong { color: #0F172A; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.link-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  background: #F8FAFC;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.link-card:hover {
+  border-color: var(--blue);
+  transform: translateY(-2px);
+}
+.link-card h3 {
+  font-size: 1.05rem;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+.link-card p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 0;
+}
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 11px 18px;
+  border-radius: 10px;
+  margin-top: 8px;
+}
+.btn:hover { background: #1E40AF; }
+footer {
+  max-width: 860px;
+  margin: 0 auto 40px;
+  padding: 0 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.lang-es { display: none; }
+body.es .lang-en { display: none; }
+body.es .lang-es { display: block; }
+span.lang-es, a.lang-es { display: none; }
+body.es span.lang-en, body.es a.lang-en { display: none; }
+body.es span.lang-es, body.es a.lang-es { display: inline; }
+@media (max-width: 600px) {
+  .card { padding: 24px 20px; }
+  h1 { font-size: 1.55rem; }
+}
+</style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span>Bill<strong>Vox</strong></span>
+      </a>
+      <nav>
+        <a href="index.html"><span class="lang-en">Home</span><span class="lang-es">Inicio</span></a>
+        <a href="privacy.html"><span class="lang-en">Privacy</span><span class="lang-es">Privacidad</span></a>
+        <a href="terms.html" class="active"><span class="lang-en">Terms</span><span class="lang-es">Términos</span></a>
+        <a href="delete-account.html"><span class="lang-en">Delete Data</span><span class="lang-es">Eliminar Datos</span></a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    
+<div class="card">
+  <div class="lang-en">
+    <h1>Terms of Use</h1>
+    <p class="meta">Effective Date: December 10, 2026 &middot; App: BillVox (<code>com.billvox.app</code>)</p>
+    <p>By downloading or using <strong>BillVox</strong>, you agree to these Terms of Use. If you do not agree, please do not use the App.</p>
+
+    <h2>1. License &amp; Permitted Use</h2>
+    <p>We grant you a limited, non-exclusive, non-transferable, revocable license to use BillVox for creating quotes, estimates, invoices, and tracking business expenses in compliance with applicable laws.</p>
+
+    <h2>2. Free Plan &amp; BillVox Pro Subscriptions</h2>
+    <ul>
+      <li><strong>Free Tier:</strong> Includes core quoting and invoicing features (up to 5 documents per month plus 5 complimentary welcome Pro Passes).</li>
+      <li><strong>BillVox Pro:</strong> Available as an auto-renewing Monthly or Annual subscription, or as a one-time Lifetime unlock, purchased via Google Play Billing.</li>
+      <li><strong>Auto-Renewal &amp; Cancellation:</strong> Subscriptions renew automatically unless canceled at least 24 hours before the end of the current billing period in your Google Play account settings. Refunds are handled in accordance with Google Play's refund policies.</li>
+      <li><strong>Restore Purchases:</strong> You can restore an active subscription or Lifetime unlock on any Android device signed in with the same Google Play account via <strong>Settings &rarr; Restore purchases</strong>.</li>
+    </ul>
+
+    <h2>3. Tax, Accounting &amp; Legal Responsibility</h2>
+    <p>BillVox is a document creation and organization tool. It is <strong>not</strong> a certified tax authority, legal advisor, or accounting firm. You are solely responsible for verifying the accuracy of your prices, taxes, payment links, and compliance with local invoicing and fiscal regulations.</p>
+
+    <h2>4. AI Features Accuracy</h2>
+    <p>Voice AI dictation and Voice Expense AI use automated language models to pre-fill fields. You must review all AI-generated amounts, customer details, and line items before sending any document to a client.</p>
+
+    <h2>5. Limitation of Liability</h2>
+    <p>BillVox is provided "as is" without warranties of any kind. To the maximum extent permitted by law, we are not liable for indirect or consequential damages, lost profits, or data loss resulting from device failure when cloud backup is not enabled.</p>
+
+    <h2>6. Contact</h2>
+    <p>Questions about these Terms? Contact <a href="mailto:billvox.support@proton.me">billvox.support@proton.me</a>.</p>
+  </div>
+
+  <div class="lang-es">
+    <h1>Términos de Uso</h1>
+    <p class="meta">Fecha de vigencia: 10 de diciembre de 2026 &middot; App: BillVox (<code>com.billvox.app</code>)</p>
+    <p>Al descargar o utilizar <strong>BillVox</strong>, aceptas estos Términos de Uso. Si no estás de acuerdo, por favor no utilices la aplicación.</p>
+
+    <h2>1. Licencia y uso permitido</h2>
+    <p>Te otorgamos una licencia limitada, no exclusiva, intransferible y revocable para utilizar BillVox en la creación de cotizaciones, presupuestos, facturas y control de gastos comerciales conforme a las leyes vigentes.</p>
+
+    <h2>2. Plan gratuito y suscripciones BillVox Pro</h2>
+    <ul>
+      <li><strong>Plan Gratuito:</strong> Incluye las funciones base para cotizar y facturar (hasta 5 documentos al mes más 5 Pases Pro de bienvenida).</li>
+      <li><strong>BillVox Pro:</strong> Disponible como suscripción Mensual o Anual con renovación automática, o como compra única Vitalicia (Lifetime), gestionadas mediante Google Play Billing.</li>
+      <li><strong>Renovación y cancelación:</strong> Las suscripciones se renuevan automáticamente salvo que las canceles al menos 24 horas antes del fin del período vigente desde tu cuenta de Google Play. Los reembolsos se rigen por las políticas de Google Play.</li>
+      <li><strong>Restaurar compras:</strong> Puedes restaurar tu suscripción o acceso vitalicio en cualquier dispositivo Android con la misma cuenta de Google Play en <strong>Ajustes &rarr; Restaurar compras</strong>.</li>
+    </ul>
+
+    <h2>3. Responsabilidad fiscal y contable</h2>
+    <p>BillVox es una herramienta de productividad para redactar y organizar documentos comerciales. <strong>No</strong> sustituye a un contador, asesor legal ni sistema de facturación fiscal gubernamental. Eres responsable de verificar precios, impuestos, enlaces de pago y el cumplimiento de la normativa fiscal de tu país.</p>
+
+    <h2>4. Revisión de funciones con IA</h2>
+    <p>El dictado por voz con IA rellena campos automáticamente para ahorrarte tiempo. Debes revisar siempre los montos, conceptos y datos del cliente antes de enviar un PDF.</p>
+
+    <h2>5. Limitación de responsabilidad</h2>
+    <p>BillVox se ofrece "tal cual", sin garantías implícitas. En la medida permitida por la ley, no somos responsables por daños indirectos, pérdida de ingresos ni pérdida de datos por fallas del dispositivo cuando el respaldo en la nube no esté activado.</p>
+
+    <h2>6. Contacto</h2>
+    <p>¿Consultas sobre estos Términos? Escríbenos a <a href="mailto:billvox.support@proton.me">billvox.support@proton.me</a>.</p>
+  </div>
+</div>
+
+  </main>
+  <footer>
+    <span class="lang-en">&copy; 2026 BillVox (com.billvox.app). All rights reserved. Contact: billvox.support@proton.me</span>
+    <span class="lang-es">&copy; 2026 BillVox (com.billvox.app). Todos los derechos reservados. Contacto: billvox.support@proton.me</span>
+  </footer>
+  
+<script>
+(function() {
+  function setLang(lang) {
+    document.body.classList.toggle('es', lang === 'es');
+    document.documentElement.lang = lang === 'es' ? 'es' : 'en';
+    document.querySelectorAll('.lang-btn').forEach(function(btn) {
+      btn.classList.toggle('active', btn.dataset.lang === lang);
+    });
+    try { localStorage.setItem('billvox_lang', lang); } catch (e) {}
+  }
+  var params = new URLSearchParams(window.location.search);
+  var urlLang = params.get('lang');
+  var saved = null;
+  try { saved = localStorage.getItem('billvox_lang'); } catch (e) {}
+  var initial = (urlLang === 'es' || urlLang === 'en') ? urlLang : (saved || 'en');
+  setLang(initial);
+  document.querySelectorAll('.lang-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() { setLang(btn.dataset.lang); });
+  });
+})();
+</script>
+
+</body>
+</html>
