@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legal & Privacy Center — BillVox</title>
+  <style>
+:root {
+  --bg: #F4F7FB;
+  --surface: #FFFFFF;
+  --navy: #0B1221;
+  --navy-soft: #16213B;
+  --blue: #1D4ED8;
+  --blue-light: #EFF6FF;
+  --text: #0F172A;
+  --muted: #475569;
+  --border: #E2E8F0;
+  --radius: 14px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+header {
+  background: var(--navy);
+  color: #FFFFFF;
+  padding: 20px 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.header-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--navy-soft);
+  border: 1px solid rgba(59,130,246,0.45);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+}
+.brand-mark span {
+  display: block;
+  width: 3px;
+  border-radius: 99px;
+  background: #FFFFFF;
+}
+.brand-mark span:nth-child(1) { height: 10px; }
+.brand-mark span:nth-child(2) { height: 18px; background: #60A5FA; }
+.brand-mark span:nth-child(3) { height: 14px; }
+.brand-mark span:nth-child(4) { height: 8px; }
+.brand strong { color: #60A5FA; }
+nav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+nav a {
+  color: #CBD5E1;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+nav a:hover, nav a.active { color: #FFFFFF; }
+.lang-switch {
+  display: inline-flex;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 999px;
+  padding: 3px;
+  gap: 2px;
+}
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: #CBD5E1;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.lang-btn.active {
+  background: var(--blue);
+  color: #FFFFFF;
+}
+main {
+  max-width: 860px;
+  margin: 32px auto 64px;
+  padding: 0 20px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 36px 32px;
+  box-shadow: 0 6px 24px rgba(15,23,42,0.04);
+}
+h1 {
+  font-size: 1.9rem;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  margin-bottom: 10px;
+  color: var(--navy);
+}
+.meta {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 26px;
+}
+h2 {
+  font-size: 1.18rem;
+  color: var(--navy);
+  margin-top: 26px;
+  margin-bottom: 10px;
+}
+p { margin-bottom: 12px; color: #1E293B; }
+ul, ol {
+  margin: 0 0 14px 22px;
+  color: #1E293B;
+}
+li { margin-bottom: 6px; }
+.callout {
+  background: var(--blue-light);
+  border: 1px solid #BFDBFE;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin: 18px 0;
+  color: #1E3A8A;
+}
+.callout strong { color: #0F172A; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.link-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  background: #F8FAFC;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.link-card:hover {
+  border-color: var(--blue);
+  transform: translateY(-2px);
+}
+.link-card h3 {
+  font-size: 1.05rem;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+.link-card p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 0;
+}
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 11px 18px;
+  border-radius: 10px;
+  margin-top: 8px;
+}
+.btn:hover { background: #1E40AF; }
+footer {
+  max-width: 860px;
+  margin: 0 auto 40px;
+  padding: 0 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.lang-es { display: none; }
+body.es .lang-en { display: none; }
+body.es .lang-es { display: block; }
+span.lang-es, a.lang-es { display: none; }
+body.es span.lang-en, body.es a.lang-en { display: none; }
+body.es span.lang-es, body.es a.lang-es { display: inline; }
+@media (max-width: 600px) {
+  .card { padding: 24px 20px; }
+  h1 { font-size: 1.55rem; }
+}
+</style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span>Bill<strong>Vox</strong></span>
+      </a>
+      <nav>
+        <a href="index.html" class="active"><span class="lang-en">Home</span><span class="lang-es">Inicio</span></a>
+        <a href="privacy.html"><span class="lang-en">Privacy</span><span class="lang-es">Privacidad</span></a>
+        <a href="terms.html"><span class="lang-en">Terms</span><span class="lang-es">Términos</span></a>
+        <a href="delete-account.html"><span class="lang-en">Delete Data</span><span class="lang-es">Eliminar Datos</span></a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    
+<div class="card">
+  <div class="lang-en">
+    <h1>BillVox Legal &amp; Privacy Center</h1>
+    <p class="meta">Official policies and account data controls for <strong>BillVox: Invoice &amp; Quote Maker</strong> (<code>com.billvox.app</code>).</p>
+    <p>BillVox is an offline-first voice AI quoting, invoicing, and expense tracking app built for freelancers, contractors, and small businesses. Use the links below to review how your data is handled, read our Terms of Use, or request account and data deletion.</p>
+    <div class="grid">
+      <a class="link-card" href="privacy.html">
+        <h3>Privacy Policy</h3>
+        <p>How BillVox handles local records, AI voice dictation, optional cloud backup, and subscriptions.</p>
+      </a>
+      <a class="link-card" href="terms.html">
+        <h3>Terms of Use</h3>
+        <p>Free plan limits, BillVox Pro subscriptions, billing rules, and user responsibilities.</p>
+      </a>
+      <a class="link-card" href="delete-account.html">
+        <h3>Delete Account &amp; Data</h3>
+        <p>Step-by-step instructions to delete your BillVox account, cloud backups, and local records.</p>
+      </a>
+    </div>
+  </div>
+  <div class="lang-es">
+    <h1>Centro Legal y de Privacidad de BillVox</h1>
+    <p class="meta">Políticas oficiales y control de datos para <strong>BillVox: Creador de Facturas</strong> (<code>com.billvox.app</code>).</p>
+    <p>BillVox es una aplicación offline-first para crear cotizaciones, facturas y registrar gastos por voz con IA, diseñada para técnicos, independientes y pequeños negocios. Usa los enlaces de abajo para consultar cómo protegemos tus datos, leer los Términos de Uso o solicitar la eliminación de tu cuenta.</p>
+    <div class="grid">
+      <a class="link-card" href="privacy.html">
+        <h3>Política de Privacidad</h3>
+        <p>Cómo gestiona BillVox tus datos locales, el dictado por voz con IA, el respaldo opcional y las suscripciones.</p>
+      </a>
+      <a class="link-card" href="terms.html">
+        <h3>Términos de Uso</h3>
+        <p>Condiciones del plan gratuito, suscripciones BillVox Pro, facturación y responsabilidades del usuario.</p>
+      </a>
+      <a class="link-card" href="delete-account.html">
+        <h3>Eliminar Cuenta y Datos</h3>
+        <p>Instrucciones paso a paso para borrar tu cuenta de BillVox, respaldos en la nube y datos locales.</p>
+      </a>
+    </div>
+  </div>
+</div>
+
+  </main>
+  <footer>
+    <span class="lang-en">&copy; 2026 BillVox (com.billvox.app). All rights reserved. Contact: billvox.support@proton.me</span>
+    <span class="lang-es">&copy; 2026 BillVox (com.billvox.app). Todos los derechos reservados. Contacto: billvox.support@proton.me</span>
+  </footer>
+  
+<script>
+(function() {
+  function setLang(lang) {
+    document.body.classList.toggle('es', lang === 'es');
+    document.documentElement.lang = lang === 'es' ? 'es' : 'en';
+    document.querySelectorAll('.lang-btn').forEach(function(btn) {
+      btn.classList.toggle('active', btn.dataset.lang === lang);
+    });
+    try { localStorage.setItem('billvox_lang', lang); } catch (e) {}
+  }
+  var params = new URLSearchParams(window.location.search);
+  var urlLang = params.get('lang');
+  var saved = null;
+  try { saved = localStorage.getItem('billvox_lang'); } catch (e) {}
+  var initial = (urlLang === 'es' || urlLang === 'en') ? urlLang : (saved || 'en');
+  setLang(initial);
+  document.querySelectorAll('.lang-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() { setLang(btn.dataset.lang); });
+  });
+})();
+</script>
+
+</body>
+</html>
